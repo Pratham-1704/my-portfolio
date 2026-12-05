@@ -5,7 +5,7 @@ const SITE = {
   name: "Tukaram Sidruk Senior Developer", // your business name
   tagline: "We build things that work for your customers.",
   intro: "A short line about who you are and who you help. Replace this with one or two sentences clients can understand at a glance.",
-  email: "ceo@tukaramsidruk.com",
+  email: "tukaramsid5095@gmail.com",
   phone: "+91 8767622095",
   city: "kasarutale, India",
   stats: [["Projects delivered", "40+"], ["Years working", "6"], ["Repeat clients", "70%"]],
