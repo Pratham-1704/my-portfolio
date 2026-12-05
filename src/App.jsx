@@ -13,8 +13,8 @@ const SITE = {
 
 const SERVICES = [
   { title: "Websites", text: "Fast, clear sites that explain what you do and bring in enquiries." },
-  { title: "Software", text: "Custom apps and dashboards that replace spreadsheets and paperwork." },
-  { title: "Branding", text: "Logos, print and social media that make your business easy to recognise." },
+  { title: "Portfolios", text: "Showcase your work with a professional portfolio that highlights your skills and achievements." },
+  { title: "Seo Optimization", text: "Improve your website's visibility in search engine results and drive more organic traffic." },
 ];
 
 const TESTIMONIALS = [
@@ -27,9 +27,9 @@ const PROJECTS = [
   { title: "Riverside Café Rebrand", cat: "Branding", year: 2026, client: "Riverside Café", summary: "New identity, signage and menu design for a neighbourhood café.", role: "Brand strategy, logo, print", result: "Weekday footfall up 28% in three months.", c: ["#2b4eff", "#ffb703", "#ff6b6b"] },
   { title: "Orbit Delivery App", cat: "Software", year: 2026, client: "Orbit Logistics", summary: "A driver and dispatcher app that replaces paper route sheets.", role: "Product design, React front end", result: "Missed deliveries cut by 40%.", c: ["#06d6a0", "#14213d", "#ffd166"] },
   { title: "Harbor Law Website", cat: "Web", year: 2025, client: "Harbor & Rao", summary: "A clear, fast site that explains services and books consultations.", role: "Design, development, copy", result: "Online enquiries doubled.", c: ["#14213d", "#2b4eff", "#e8edf6"] },
-  { title: "GreenGrid Dashboard", cat: "Software", year: 2025, client: "GreenGrid Energy", summary: "Live energy usage dashboard for facility managers.", role: "Data visualisation, front end", result: "Adopted by 120 sites.", c: ["#2a9d8f", "#e9c46a", "#264653"] },
+  /*{ title: "GreenGrid Dashboard", cat: "Software", year: 2025, client: "GreenGrid Energy", summary: "Live energy usage dashboard for facility managers.", role: "Data visualisation, front end", result: "Adopted by 120 sites.", c: ["#2a9d8f", "#e9c46a", "#264653"] },
   { title: "Kite Festival Campaign", cat: "Branding", year: 2025, client: "City Tourism Board", summary: "Posters, social media and wayfinding for a three-day festival.", role: "Campaign design", result: "18,000 attendees.", c: ["#ef476f", "#ffd166", "#118ab2"] },
-  { title: "Atlas Online Store", cat: "Web", year: 2024, client: "Atlas Handicrafts", summary: "A store that lets artisans list and ship their own products.", role: "E-commerce build, payments", result: "First 500 orders in 60 days.", c: ["#8338ec", "#ff006e", "#ffbe0b"] },
+  { title: "Atlas Online Store", cat: "Web", year: 2024, client: "Atlas Handicrafts", summary: "A store that lets artisans list and ship their own products.", role: "E-commerce build, payments", result: "First 500 orders in 60 days.", c: ["#8338ec", "#ff006e", "#ffbe0b"] },*/
 ];
 // ---------- end of editable section ----------
 
